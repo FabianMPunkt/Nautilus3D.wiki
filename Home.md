@@ -15,4 +15,6 @@ Important: Please always use the latest versions of Sodium / Forge / Fabric / Op
 
 The 1.8 and 1.12 editions include all of the "new" 1.14 textures.
 
+## Feature list
+
 ![image](https://user-images.githubusercontent.com/78741736/184532144-8fbce30b-985a-4c38-8586-10d79f6e8a15.png)
